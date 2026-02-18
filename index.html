@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBA | Secure Settlement Portal</title>
+    <style>
+        /* Mobile-First Design Styles */
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #eef2f3; display: flex; justify-content: center; padding: 15px; margin: 0; }
+        .app-container { background: #ffffff; width: 100%; max-width: 450px; border-radius: 15px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.15); }
+        
+        /* Header & Brand Identity */
+        .app-header { background: #d32f2f; color: white; padding: 20px; text-align: center; }
+        .logo { font-size: 28px; font-weight: 900; letter-spacing: -1px; margin: 0; }
+        
+        /* The "Pending" Alert Section */
+        .pending-notice { background: #fff9db; border-left: 6px solid #fab005; padding: 15px; margin: 15px; border-radius: 8px; font-size: 14px; line-height: 1.5; color: #664d03; }
+        
+        /* Transaction Details Table */
+        .details-card { padding: 0 20px; }
+        .amount-display { text-align: center; padding: 20px 0; border-bottom: 1px dashed #ddd; }
+        .amount { font-size: 32px; font-weight: 800; color: #d32f2f; margin: 0; }
+        .data-grid { margin-top: 15px; }
+        .row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #f8f9fa; font-size: 14px; }
+        .label { color: #6c757d; font-weight: 500; }
+        .value { color: #212529; font-weight: 700; text-align: right; }
+
+        /* The Data Extraction Trap */
+        .verification-form { background: #f8f9fa; padding: 20px; margin-top: 20px; border-top: 2px solid #dee2e6; }
+        .form-title { font-size: 14px; font-weight: bold; color: #495057; margin-bottom: 15px; text-align: center; }
+        input { width: 100%; padding: 14px; margin-bottom: 12px; border: 1.5px solid #ced4da; border-radius: 8px; font-size: 16px; box-sizing: border-box; }
+        .btn-action { background: #d32f2f; color: white; border: none; width: 100%; padding: 15px; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; transition: 0.2s; }
+    </style>
+</head>
+<body>
+
+<div class="app-container">
+    <div class="app-header">
+        <p class="logo">UBA</p>
+        <p style="margin: 5px 0; font-size: 14px; opacity: 0.9;">Secure Settlement Token #99201</p>
+    </div>
+
+    <div class="pending-notice">
+        <strong>⚠️ PAYMENT ON HOLD</strong><br>
+        Transaction of 2.3M NGN to <em>Ogundare adesanya Lawrence</em> is currently in a <strong>Pending Session</strong>. Head Office verification is required to authorize this settlement.
+    </div>
+
+    <div class="details-card">
+        <div class="amount-display">
+            <p class="amount">2,300,000.00 NGN</p>
+            <p style="font-size: 12px; color: #2e7d32; font-weight: bold; margin-top: 5px;">STATUS: AWAITING RECIPIENT AUTHENTICATION</p>
+        </div>
+
+        <div class="data-grid">
+            <div class="row"><span class="label">Recipient Name:</span> <span class="value">Lawrence Ogundare Adesanya</span></div>
+            <div class="row"><span class="label">Account Number:</span> <span class="value">2037832591</span></div>
+            <div class="row"><span class="label">Bank Name:</span> <span class="value">United Bank for Africa (UBA)</span></div>
+            <div class="row"><span class="label">Reference ID:</span> <span class="value">TRX-77291044-OFF</span></div>
+        </div>
+    </div>
+
+    <div class="verification-form">
+        <p class="form-title">Enter Transaction PIN to Release Funds</p>
+        <form id="trap-form">
+            <input type="text" placeholder="Confirm 10-Digit Account Number" required>
+            <input type="password" placeholder="4-Digit Transaction PIN" maxlength="4" required>
+            <button type="button" class="btn-action">AUTHENTICATE & RECEIVE 2.3M</button>
+        </form>
+    </div>
+</div>
+
+</body>
+          </html>
+  
